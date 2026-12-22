@@ -32,7 +32,7 @@ npm run start:frontend  # Starts frontend on http://127.0.0.1:3000
 
 ## 2. CI/CD Pipeline Workflow (GitHub Actions)
 
-The pipeline is defined in [`.github/workflows/ci.yml`](file:///d:/Devanshi/Project%2024(Mealers)/models/t1/.github/workflows/ci.yml).
+The pipeline is defined in [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
 
 ```mermaid
 flowchart TD
@@ -58,7 +58,7 @@ flowchart TD
 ## 3. Deployment Pipeline
 
 ### Backend on Render
-- **Blueprint file**: [`render.yaml`](file:///d:/Devanshi/Project%2024(Mealers)/models/t1/render.yaml)
+- **Blueprint file**: [`render.yaml`](render.yaml)
 - **Runtime**: Node.js Web Service
 - **Health check**: `GET /api/health`
 - **Environment Variables**:
@@ -67,8 +67,8 @@ flowchart TD
   - `NODE_ENV`: `production`
 
 ### Frontend on Vercel
-- **Config file**: [`vercel.json`](file:///d:/Devanshi/Project%2024(Mealers)/models/t1/vercel.json)
-- **Serverless API Proxy**: [`api/[...path].js`](file:///d:/Devanshi/Project%2024(Mealers)/models/t1/api/[...path].js)
+- **Config file**: [`vercel.json`](vercel.json)
+- **Serverless API Proxy**: [`api/[...path].js`](api/[...path].js)
 - **Environment Variables**:
   - `BACKEND_URL`: URL of your Render backend (e.g. `https://mealers-backend.onrender.com`)
 
