@@ -26,7 +26,7 @@ Mealers is a local campus meal coordination demo with a minimalist light glass i
 3. In [Render Dashboard](https://dashboard.render.com/):
    - **Option A (Blueprint - 1-Click)**:
      - Click **New +** -> **Blueprint**.
-     - Select your GitHub repository. Render reads [`render.yaml`](file:///d:/Devanshi/Project%2024(Mealers)/models/t1/render.yaml) and provisions both backend and frontend automatically.
+     - Select your GitHub repository. Render reads [`render.yaml`](render.yaml) and provisions both backend and frontend automatically.
      - When prompted, provide your `MONGODB_URI`.
    - **Option B (Manual Web Service)**:
      - Click **New +** -> **Web Service** -> Connect your repo.
@@ -62,7 +62,7 @@ Mealers is a local campus meal coordination demo with a minimalist light glass i
 ### 3. Deploy Frontend on Render (Alternative)
 
 If using Render for both backend and frontend:
-1. If using the [`render.yaml`](file:///d:/Devanshi/Project%2024(Mealers)/models/t1/render.yaml) Blueprint, Render automatically provisions `mealers-frontend` and links `BACKEND_URL` to `mealers-backend`.
+1. If using the [`render.yaml`](render.yaml) Blueprint, Render automatically provisions `mealers-frontend` and links `BACKEND_URL` to `mealers-backend`.
 2. For manual setup:
    - **Name**: `mealers-frontend`
    - **Root Directory**: `frontend`
