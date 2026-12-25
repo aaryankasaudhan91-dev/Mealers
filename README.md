@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="Mealers: Plan a campus meal ahead and pick your collection time." width="100%" />
+</p>
+
 # Mealers MVP
 
 Mealers is a local campus meal coordination demo with a minimalist light glass interface matching the pitch palette. All identities, records and menus are synthetic. No real payments or measured savings are claimed.
